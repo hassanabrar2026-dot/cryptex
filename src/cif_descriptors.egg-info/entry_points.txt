@@ -1,0 +1,2 @@
+[console_scripts]
+cif-describe = cif.cli:main

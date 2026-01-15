@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+src/cif/__init__.py
+src/cif/crystal.py
+src/cif.egg-info/PKG-INFO
+src/cif.egg-info/SOURCES.txt
+src/cif.egg-info/dependency_links.txt
+src/cif.egg-info/requires.txt
+src/cif.egg-info/top_level.txt
+src/cif/descriptors/__init__.py
+src/cif/descriptors/base.py
+src/cif/descriptors/chemistry.py
+src/cif/descriptors/geometry.py
+src/cif/descriptors/graph.py
+src/cif/descriptors/symmetry.py
+tests/test_basic.py

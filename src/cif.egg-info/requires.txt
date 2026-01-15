@@ -1,0 +1,7 @@
+pymatgen
+ase
+numpy
+scipy
+pandas
+networkx
+spglib

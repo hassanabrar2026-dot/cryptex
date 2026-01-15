@@ -1,0 +1,21 @@
+Metadata-Version: 2.4
+Name: cif-descriptors
+Version: 0.1.0
+Summary: A novel, extensible, ML-ready crystal descriptor engine for CIF structures.
+Author-email: Your Name <you@example.com>
+License: MIT
+Project-URL: Homepage, https://github.com/yourusername/cif-descriptors
+Project-URL: Source, https://github.com/yourusername/cif-descriptors
+Project-URL: Issues, https://github.com/yourusername/cif-descriptors/issues
+Keywords: materials-science,crystallography,descriptors,machine-learning,CIF,pymatgen,spglib
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Classifier: Topic :: Scientific/Engineering :: Chemistry
+Classifier: Topic :: Scientific/Engineering :: Physics
+Classifier: Topic :: Scientific/Engineering :: Artificial Intelligence
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: pymatgen>=2024.0.0
+Requires-Dist: spglib>=2.0.0
+Requires-Dist: numpy>=1.26
